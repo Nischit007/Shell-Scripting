@@ -1,7 +1,7 @@
 #!/bin/bash
 
 
-echo "What github opeation do you want to perform (push/pull) : "
+echo "What github opeation do you want to perform ( push/pull ) : "
 read OPERATION
 
 
