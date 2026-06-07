@@ -1,0 +1,12 @@
+Best interview answer (simple & correct)
+
+You can say:
+
+~ represents the home directory of the currently logged-in user in Linux.
+It automatically expands to the user's home path, like /home/username or /root for the root user.
+
+🧠 Slightly deeper answer (to impress interviewer)
+
+~ is a shell shortcut (tilde expansion) that points to the current user's home directory.
+For example, if the user is nischit, then ~ becomes /home/nischit.
+If the user is root, it becomes /root.
